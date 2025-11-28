@@ -6,6 +6,8 @@ This lab demonstrates a **Social Media Content Generation Agentic AI** built usi
 
 ## What is Agentic AI?
 
+![Agentic AI Hero](assets/hero_tools_make_an_agent.png)
+
 Agentic AI refers to artificial intelligence systems that can autonomously perform tasks by:
 - **Understanding user intent** through natural language
 - **Making decisions** about which tools to use
@@ -16,6 +18,10 @@ Agentic AI refers to artificial intelligence systems that can autonomously perfo
 Unlike traditional content creation tools, this agentic AI system actively uses multiple specialized tools to generate media, analyze trends, and create content that's tailored to specific business needs.
 
 ## Architecture
+
+### System Diagram
+
+![Social Media Content Generation Agent Architecture](assets/diagram.png)
 
 ### Core Components
 
@@ -243,6 +249,9 @@ lab_102/
 ├── agent.py                  # Agent definition and configuration
 ├── tools.py                  # Tool implementations
 ├── requirements.txt          # Python dependencies
+├── assets/                   # Images and diagrams
+│   ├── hero_tools_make_an_agent.png
+│   └── diagram.png
 ├── generated_images/         # Output directory for generated media
 │   ├── generated_image_*.png
 │   └── generated_video_*.mp4
